@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: #020b14;
+    color: #f0f9ff;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    user-select: none;
+}
+
+canvas {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    display: block;
+    cursor: crosshair;
+    background: radial-gradient(circle at 50% 25%, #0c3b5e 0%, #05192b 65%, #020812 100%);
+    transition: background 0.45s ease;
+}
+
+.hud-superior {
+    position: fixed;
+    top: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 92%;
+    max-width: 920px;
+    text-align: center;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.etiqueta-marca {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    padding: 4px 14px;
+    border-radius: 999px;
+    background: rgba(56, 189, 248, 0.16);
+    border: 1px solid rgba(125, 211, 252, 0.45);
+    color: #bae6fd;
+    margin-bottom: 6px;
+}
+
+h1 {
+    font-size: clamp(1.7rem, 3.6vw, 2.7rem);
+    letter-spacing: 4px;
+    color: #ffffff;
+    text-shadow: 0 0 14px #38bdf8, 0 0 30px #2dd4bf;
+    margin-bottom: 4px;
+}
+
+.descripcion {
+    font-size: clamp(0.84rem, 1.3vw, 0.98rem);
+    color: #e0f2fe;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
+}
+
+.hud-inferior {
+    position: fixed;
+    bottom: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 92%;
+    max-width: 920px;
+    text-align: center;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.ayuda {
+    font-size: clamp(0.8rem, 1.2vw, 0.92rem);
+    color: #7dd3fc;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+}
